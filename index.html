@@ -1,0 +1,285 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <!-- daisyUI  -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-primary: #6856f7;
+        --color-sec: #eef2ff;
+      }
+    </style>
+  </head>
+  <body class="overflow-x-hidden">
+    <!-- Navbar -->
+    <div class="navbar bg-base-100 shadow-sm px-2 md:px-6">
+      <div class="navbar-start">
+        <a href="index.html" class="btn btn-ghost text-xl text-primary"
+          >SwiftCart</a
+        >
+      </div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="navbar-end gap-2">
+        <button type="button" class="btn btn-sm md:btn-md relative">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span
+            data-cart-count
+            class="badge badge-primary badge-sm absolute -top-2 -right-2 min-w-5 h-5 px-1"
+            >0</span
+          >
+        </button>
+        <div class="dropdown dropdown-end lg:hidden">
+          <div tabindex="0" role="button" class="btn btn-ghost">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h8m-8 6h16"
+              />
+            </svg>
+          </div>
+          <ul
+            tabindex="-1"
+            class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
+          >
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Banner -->
+    <div
+      class="hero min-h-[70vh] md:h-96"
+      style="background-image: url(&quot;./assets/banner.png&quot;)"
+    >
+      <div class="hero-overlay"></div>
+      <div
+        class="hero-content text-neutral-content justify-center md:justify-start text-center md:text-left px-4"
+      >
+        <div class="max-w-md">
+          <h1 class="mb-5 text-3xl md:text-5xl font-bold">
+            Best Collection For You
+          </h1>
+          <p class="mb-5">
+            Discover the latest trends in fashio, electronics, and more. Shop
+            with confidence and style at SwiftCart.
+          </p>
+          <div class="w-full flex items-center justify-center">
+            <button
+              class="btn btn-primary  mx-auto md:mx-0"
+            >
+              Shop Now
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Why choose Us  -->
+    <div class="mt-10 bg-[#F9FAFB] px-4 py-12 md:px-8">
+      <div class="text-center max-w-6xl mx-auto">
+        <h1 class="text-3xl md:text-4xl font-bold">Why Choose Us</h1>
+        <p class="font-light mt-4">
+          We provide the best shopping experience with top-notch services
+        </p>
+      </div>
+      <div
+        class="grid gap-6 mt-10 max-w-6xl mx-auto sm:grid-cols-2 lg:grid-cols-4"
+      >
+        <div class="bg-white rounded-md shadow-sm p-6">
+          <div
+            class="w-12 h-12 bg-sec flex justify-center items-center rounded-md shadow-md mb-4"
+          >
+            <i class="fa-solid fa-truck-fast text-xl text-primary"></i>
+          </div>
+          <h4 class="font-bold">Free Delivery</h4>
+          <p class="text-sm font-light">
+            Get your orders delivered to your doorstep quickly and efficiently
+          </p>
+        </div>
+        <div class="bg-white rounded-md shadow-sm p-6">
+          <div
+            class="w-12 h-12 bg-sec flex justify-center items-center rounded-md shadow-md mb-4"
+          >
+            <i class="fa-solid fa-headset text-xl text-primary"></i>
+          </div>
+          <h4 class="font-bold">24/7 Support</h4>
+          <p class="text-sm font-light">Our support system is available</p>
+        </div>
+        <div class="bg-white rounded-md shadow-sm p-6">
+          <div
+            class="w-12 h-12 bg-sec flex justify-center items-center rounded-md shadow-md mb-4"
+          >
+            <i class="fa-solid fa-shield-halved text-xl text-primary"></i>
+          </div>
+          <h4 class="font-bold">Secure Payment</h4>
+          <p class="text-sm font-light">
+            Your transactions are protected with trusted and secure checkout.
+          </p>
+        </div>
+        <div class="bg-white rounded-md shadow-sm p-6">
+          <div
+            class="w-12 h-12 bg-sec flex justify-center items-center rounded-md shadow-md mb-4"
+          >
+            <i class="fa-solid fa-rotate-left text-xl text-primary"></i>
+          </div>
+          <h4 class="font-bold">Easy Returns</h4>
+          <p class="text-sm font-light">
+            Return products quickly and hassle-free if they are not a good fit.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trending Now -->
+    <div class="px-4 py-10 md:px-8">
+      <h2 class="font-bold text-3xl mb-6 max-w-6xl mx-auto">Trending Now</h2>
+      <div
+        id="trending"
+        class="grid gap-6 max-w-6xl mx-auto grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"
+      ></div>
+    </div>
+
+    <div id="product" class="mt-4 space-y-2"></div>
+
+    <dialog id="productDetailsModal" class="modal">
+      <div class="modal-box max-w-4xl p-0 overflow-hidden">
+        <form method="dialog">
+          <button class="btn btn-sm btn-circle btn-ghost absolute right-2 top-2 z-10">
+            ✕
+          </button>
+        </form>
+        <div id="productDetailsModalContent" class="p-6">
+          <div class="flex justify-center py-10">
+            <span class="loading loading-spinner loading-lg text-primary"></span>
+          </div>
+        </div>
+      </div>
+      <form method="dialog" class="modal-backdrop">
+        <button>close</button>
+      </form>
+    </dialog>
+
+    <!-- Footer  -->
+    <footer class="bg-[#15233B] text-slate-300 mt-10">
+      <div class="max-w-6xl mx-auto px-6 py-12">
+        <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+          <div>
+            <h3 class="text-3xl font-bold text-primary">SwiftCart</h3>
+            <p class="mt-4 text-slate-400 leading-7">
+              Your one-stop shop for all your fashion and lifestyle needs.
+              Quality products, fast delivery, and excellent support.
+            </p>
+          </div>
+
+          <div>
+            <h4 class="text-xs tracking-widest font-semibold text-slate-400 uppercase">
+              Quick Links
+            </h4>
+            <div class="mt-4 flex flex-col gap-3">
+              <a href="index.html" class="hover:text-white transition-colors">Home</a>
+              <a href="products.html" class="hover:text-white transition-colors"
+                >Products</a
+              >
+              <a href="about.html" class="hover:text-white transition-colors">About</a>
+              <a href="contact.html" class="hover:text-white transition-colors"
+                >Contact</a
+              >
+            </div>
+          </div>
+
+          <div>
+            <h4 class="text-xs tracking-widest font-semibold text-slate-400 uppercase">
+              Support
+            </h4>
+            <div class="mt-4 flex flex-col gap-3">
+              <a href="#" class="hover:text-white transition-colors">FAQ</a>
+              <a href="#" class="hover:text-white transition-colors">Shipping</a>
+              <a href="#" class="hover:text-white transition-colors">Returns</a>
+              <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="text-xs tracking-widest font-semibold text-slate-400 uppercase">
+              Subscribe To Our Newsletter
+            </h4>
+            <p class="mt-4 text-slate-400">
+              The latest news, articles, and resources, sent to your inbox
+              weekly.
+            </p>
+            <form class="mt-4 flex flex-col md:flex-row md:items-center gap-3">
+              <input
+                type="email"
+                placeholder="Enter your email"
+                class="w-full md:flex-1 md:min-w-0 px-4 py-3 rounded-md bg-white text-slate-800 outline-none"
+              />
+              <button
+                class="w-full md:w-auto md:shrink-0 px-5 py-3 rounded-md bg-primary text-white font-semibold"
+              >
+                Subscribe
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div
+          class="mt-10 pt-6 border-t border-slate-700 flex flex-col gap-4 md:flex-row md:items-center md:justify-between"
+        >
+          <p class="text-slate-400 text-sm">© 2026 SwiftCart, Inc. All rights reserved.</p>
+          <div class="flex items-center gap-5 text-xl text-slate-400">
+            <a href="#" class="hover:text-white transition-colors"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a href="#" class="hover:text-white transition-colors"
+              ><i class="fa-brands fa-twitter"></i
+            ></a>
+            <a href="#" class="hover:text-white transition-colors"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a href="#" class="hover:text-white transition-colors"
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
+            <a href="#" class="hover:text-white transition-colors"
+              ><i class="fa-regular fa-envelope"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="cart.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
